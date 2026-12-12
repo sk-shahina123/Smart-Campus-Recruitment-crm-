@@ -1,0 +1,79 @@
+
+<template>
+    <lightning-card title="Smart Campus Recruitment Dashboard"
+                    icon-name="standard:dashboard">
+
+        <div class="dashboard-container">
+
+            <div class="slds-grid slds-wrap slds-gutters">
+
+                <div class="slds-col slds-size_1-of-1
+                            slds-medium-size_1-of-3">
+                    <div class="metric-card total">
+                        <p>Total Students</p>
+                        <h2>{totalStudents}</h2>
+                    </div>
+                </div>
+
+                <div class="slds-col slds-size_1-of-1
+                            slds-medium-size_1-of-3">
+                    <div class="metric-card eligible">
+                        <p>Eligible Students</p>
+                        <h2>{eligibleStudents}</h2>
+                    </div>
+                </div>
+
+                <div class="slds-col slds-size_1-of-1
+                            slds-medium-size_1-of-3">
+                    <div class="metric-card placed">
+                        <p>Placed Students</p>
+                        <h2>{placedStudents}</h2>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="search-section">
+                <lightning-input
+                    type="search"
+                    label="Search Students"
+                    placeholder="Search by name, roll number or email"
+                    value={searchKey}
+                    onchange={handleSearch}>
+                </lightning-input>
+            </div>
+
+            <template lwc:if={error}>
+                <div class="slds-text-color_error slds-p-around_medium">
+                    {error}
+                </div>
+            </template>
+
+            <template lwc:if={isLoading}>
+                <lightning-spinner
+                    alternative-text="Loading students"
+                    size="medium">
+                </lightning-spinner>
+            </template>
+
+            <template lwc:if={hasStudents}>
+                <div class="table-section">
+                    <lightning-datatable
+                        key-field="Id"
+                        data={filteredStudents}
+                        columns={columns}
+                        hide-checkbox-column>
+                    </lightning-datatable>
+                </div>
+            </template>
+
+            <template lwc:if={showEmptyMessage}>
+                <p class="empty-message">
+                    No student records found.
+                </p>
+            </template>
+
+        </div>
+
+    </lightning-card>
+</template>

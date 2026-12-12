@@ -1,0 +1,51 @@
+
+.dashboard-container {
+    padding: 20px;
+}
+
+.metric-card {
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    min-height: 115px;
+    color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.metric-card p {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.metric-card h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.total {
+    background: #176b87;
+}
+
+.eligible {
+    background: #27865c;
+}
+
+.placed {
+    background: #7254a5;
+}
+
+.search-section {
+    margin: 20px 0;
+    max-width: 500px;
+}
+
+.table-section {
+    margin-top: 20px;
+}
+
+.empty-message {
+    padding: 25px;
+    text-align: center;
+    color: #666666;
+}
