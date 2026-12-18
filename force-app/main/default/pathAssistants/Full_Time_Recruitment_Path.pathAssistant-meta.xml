@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Job_Requisition__c</entityName>
+    <fieldName>Job_Status__c</fieldName>
+    <masterLabel>Full-Time Recruitment Path</masterLabel>
+    <pathAssistantSteps>
+        <fieldNames>Application_Deadline__c</fieldNames>
+        <fieldNames>Employer__c</fieldNames>
+        <fieldNames>Job_Title__c</fieldNames>
+        <fieldNames>Minimum_CGPA__c</fieldNames>
+        <fieldNames>Number_of_Openings__c</fieldNames>
+        <info>&lt;p&gt;Record the cancellation reason and notify stakeholders.&lt;/p&gt;</info>
+        <picklistValueName>Cancelled</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Application_Deadline__c</fieldNames>
+        <fieldNames>Employer__c</fieldNames>
+        <fieldNames>Job_Title__c</fieldNames>
+        <fieldNames>Minimum_CGPA__c</fieldNames>
+        <fieldNames>Number_of_Openings__c</fieldNames>
+        <info>&lt;p&gt;Stop accepting applications and finalize recruitment.&lt;/p&gt;</info>
+        <picklistValueName>Closed</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Job_Title__c</fieldNames>
+        <fieldNames>Employer__c</fieldNames>
+        <fieldNames>Number_of_Openings__c</fieldNames>
+        <fieldNames>Minimum_CGPA__c</fieldNames>
+        <fieldNames>Application_Deadline__c</fieldNames>
+        <info>&lt;p&gt;Complete the job description and eligibility requirements.&lt;/p&gt;</info>
+        <picklistValueName>Draft</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Application_Deadline__c</fieldNames>
+        <fieldNames>Employer__c</fieldNames>
+        <fieldNames>Job_Title__c</fieldNames>
+        <fieldNames>Minimum_CGPA__c</fieldNames>
+        <fieldNames>Number_of_Openings__c</fieldNames>
+        <info>&lt;p&gt;Temporarily pause recruitment and inform stakeholders.&lt;/p&gt;</info>
+        <picklistValueName>On Hold</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Application_Deadline__c</fieldNames>
+        <fieldNames>Employer__c</fieldNames>
+        <fieldNames>Job_Title__c</fieldNames>
+        <fieldNames>Minimum_CGPA__c</fieldNames>
+        <fieldNames>Number_of_Openings__c</fieldNames>
+        <info>&lt;p&gt;Publish the opportunity and accept applications.&lt;/p&gt;</info>
+        <picklistValueName>Open</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>Full_Time_Recruitment</recordTypeName>
+</PathAssistant>

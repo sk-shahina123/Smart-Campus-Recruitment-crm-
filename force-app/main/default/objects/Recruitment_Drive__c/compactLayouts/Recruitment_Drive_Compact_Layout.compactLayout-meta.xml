@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Recruitment_Drive_Compact_Layout</fullName>
+    <fields>Name</fields>
+    <fields>Drive_Name__c</fields>
+    <fields>Drive_Date__c</fields>
+    <fields>Drive_Mode__c</fields>
+    <fields>Drive_Status__c</fields>
+    <fields>Employer__c</fields>
+    <label>Recruitment Drive Compact Layout</label>
+</CompactLayout>

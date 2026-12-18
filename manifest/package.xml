@@ -1,0 +1,161 @@
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+
+    <!-- SMART CAMPUS RECRUITMENT CRM OBJECTS -->
+    <types>
+        <members>Application__c</members>
+        <members>Department__c</members>
+        <members>Interview__c</members>
+        <members>Job_Requisition__c</members>
+        <members>Placement_Offer__c</members>
+        <members>Recruitment_Drive__c</members>
+        <members>Skill__c</members>
+        <members>Student__c</members>
+        <members>Student_Skill__c</members>
+        <name>CustomObject</name>
+    </types>
+
+    <!-- PROJECT APEX CLASSES MISSING FROM ZIP -->
+    <types>
+        <members>ApplicationTriggerHandler</members>
+        <members>ApplicationTriggerHandlerTest</members>
+        <members>RecruitmentDriveMetricsQueueable</members>
+        <members>RecruitmentDriveMetricsQueueableTest</members>
+        <members>RecruitmentEligibilityAction</members>
+        <members>RecruitmentEligibilityActionTest</members>
+        <members>StudentSharingService</members>
+        <members>StudentSharingServiceTest</members>
+        <name>ApexClass</name>
+    </types>
+
+    <!-- APEX TRIGGERS -->
+    <types>
+        <!-- Add trigger API names -->
+        <members>ApplicationTrigger</members>
+        <members>StudentSharingTrigger</members>
+        <name>ApexTrigger</name>
+    </types>
+
+    <!-- FLOWS -->
+    <types>
+        <!-- Add Flow API names -->
+        <members>Automatically_Update_Student_Eligibility</members>
+        <members>Automatically_Set_Application_Status</members>
+        <members>Student_Application_Registration</members>
+        <members>Daily_Application_Review_Reminder</members>
+        <members>Application_Scheduled_Follow_Up</members>
+        <name>Flow</name>
+    </types>
+
+    <!-- PAGE LAYOUTS -->
+    <types>
+        <!-- Format: ObjectAPIName-LayoutName -->
+        <members>Application__c-Application Layout</members>
+        <members>Department__c-Department Layout</members>
+        <members>Interview__c-Interview Layout</members>
+        <members>Job_Requisition__c-Job Requisition Layout</members>
+        <members>Placement_Offer__c-Placement Officer Layout</members>
+        <members>Recruitment_Drive__c-Recruitment Drive Layout</members>
+        <members>Skill__c-Skill Layout</members>
+        <members>Student__c-Student Layout</members>
+        <members>Student_Skill__c-Student Skill Layout</members>
+        <name>Layout</name>
+    </types>
+
+    <!-- LIGHTNING RECORD PAGES / DYNAMIC FORMS -->
+    <types>
+        <members>Student_Record_Page</members>
+        <members>Job_Requisition_Record_Page</members>
+        <members>Application_Record_Page</members>
+        <members>Recruitment_Drive_Record_Page</members>
+        <members>Placement_Offer_Record_Page</members>
+        <members>Smart_Campus_Recruitment_CRM_UtilityBar</members>
+        <members>Smart_Campus_Recruitment_Dashboard</members>
+        <name>FlexiPage</name>
+    </types>
+
+    <types>
+        <members>Smart_Campus_Recruitment_CRM</members>
+        <name>CustomApplication</name>
+    </types>
+
+    <!-- PERMISSION SETS -->
+    <types>
+        <members>Student_Coordinator_Access</members>
+        <members>Placement_Manager_Access</members>
+        <name>PermissionSet</name>
+    </types>
+
+    <!-- PERMISSION SET GROUPS -->
+    <types>
+        <members>Placement_Manager_Group</members>
+        <members>Student_Coordinator_Group</members>
+        <name>PermissionSetGroup</name>
+    </types>
+
+    <!-- PUBLIC GROUPS -->
+    <types>
+        <members>Placement_Managers</members>
+        <members>Student_Coordinators</members>
+        <name>Group</name>
+    </types>
+
+    <!-- SHARING RULES -->
+    <types>
+        <!-- Add object API names for objects with project sharing rules -->
+        <members>Application__c.*</members>
+        <members>Placement_Offer__c.*</members>
+        <members>Student__c.*</members>
+        <name>SharingCriteriaRule</name>
+    </types>
+
+    <!-- APPROVAL PROCESSES -->
+    <types>
+        <members>*</members>
+        <name>ApprovalProcess</name>
+    </types>
+
+    <!-- DUPLICATE RULES -->
+    <types>
+        <members>Student__c.Student_Email_Duplicate_Rule</members>
+        <name>DuplicateRule</name>
+    </types>
+
+    <!-- MATCHING RULES -->
+    <types>
+        <members>Student__c.Student_Email_Matching_Rule</members>
+        <name>MatchingRule</name>
+    </types>
+
+    <!-- CUSTOM METADATA RECORDS -->
+    <types>
+        <!-- Format: MetadataTypeAPIName.RecordDeveloperName -->
+        <members>Recruitment_Eligibility_Rule__mdt.Default_Eligibility_Rule</members>
+        <members>Recruitment_Eligibility_Rule__mdt.Default_Placement_Criteria</members>
+        <name>CustomMetadata</name>
+    </types>
+
+    <!-- REPORTS -->
+    <types>
+        <!-- Format: ReportFolderName/ReportDeveloperName -->
+        <members>Public Reports/Student_Placement_Status_Report</members>
+        <members>Public Reports/Student_Eligibility_Report_xei</members>
+        <members>Public Reports/Students_and_Applications_Overview</members>
+        <members>Public Reports/Job_Requisitions_Applications_Overview</members>
+        <members>Public Reports/Job_Requisition_Matrix_Report_bHi</members>
+        <members>Public Reports/Students_With_Applications_Cross_Filter</members>
+        <members>Public Reports/Student_Application_Joined_Report_vkA</members>
+        <name>Report</name>
+    </types>
+
+    <!-- DASHBOARDS -->
+    <types>
+        <!-- Format: DashboardFolderName/DashboardDeveloperName -->
+        <members>Smart Campus Recruitment Dashboards/bdlCpKsmEIhkANbTwqTYWCvFJgEUNB</members>
+        <name>Dashboard</name>
+    </types>
+    <types>
+        <members>*</members>
+        <name>PathAssistant</name>
+    </types>
+    <version>67.0</version>
+</Package>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#0070D2</headerColor>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <description>An AI-powered Salesforce CRM for campus recruitment, featuring Agentforce and Prompt Builder for intelligent student-job matching and recruitment assistance.</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>Smart Campus Recruitment CRM</label>
+    <navType>Standard</navType>
+    <tabs>standard-home</tabs>
+    <tabs>Smart_Campus_Recruitment_Dashboard</tabs>
+    <tabs>standard-Account</tabs>
+    <tabs>standard-Contact</tabs>
+    <tabs>Department__c</tabs>
+    <tabs>Student__c</tabs>
+    <tabs>Skill__c</tabs>
+    <tabs>Student_Skill__c</tabs>
+    <tabs>Job_Requisition__c</tabs>
+    <tabs>Recruitment_Drive__c</tabs>
+    <tabs>Application__c</tabs>
+    <tabs>Interview__c</tabs>
+    <tabs>Placement_Offer__c</tabs>
+    <tabs>standard-report</tabs>
+    <tabs>standard-Dashboard</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>Smart_Campus_Recruitment_CRM_UtilityBar</utilityBar>
+</CustomApplication>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Application__c</entityName>
+    <fieldName>Application_Status__c</fieldName>
+    <masterLabel>Application Tracking Path</masterLabel>
+    <pathAssistantSteps>
+        <fieldNames>Student__c</fieldNames>
+        <fieldNames>Recruiter_Comments__c</fieldNames>
+        <info>&lt;p&gt;Record the rejection reason in recruiter comments.&lt;/p&gt;</info>
+        <picklistValueName>Rejected</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Student__c</fieldNames>
+        <fieldNames>Job_Requisition__c</fieldNames>
+        <fieldNames>Interview_Required__c</fieldNames>
+        <info>&lt;p&gt;Confirm selection and initiate the offer process.&lt;/p&gt;</info>
+        <picklistValueName>Selected</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Student__c</fieldNames>
+        <fieldNames>Job_Requisition__c</fieldNames>
+        <fieldNames>Interview_Required__c</fieldNames>
+        <info>&lt;p&gt;Prepare the student for the next recruitment stage.&lt;/p&gt;</info>
+        <picklistValueName>Shortlisted</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Student__c</fieldNames>
+        <fieldNames>Job_Requisition__c</fieldNames>
+        <fieldNames>Application_Date__c</fieldNames>
+        <info>&lt;p&gt;Verify student details, resume, and job eligibility.&lt;/p&gt;</info>
+        <picklistValueName>Submitted</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Student__c</fieldNames>
+        <fieldNames>Number__c</fieldNames>
+        <fieldNames>Resume_Link__c</fieldNames>
+        <info>&lt;p&gt;Review CGPA, skills, backlogs, and application details.&lt;/p&gt;</info>
+        <picklistValueName>Under Review</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Student__c</fieldNames>
+        <fieldNames>Recruiter_Comments__c</fieldNames>
+        <info>&lt;p&gt;Record the withdrawal reason and update the application.&lt;/p&gt;</info>
+        <picklistValueName>Withdrawn</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>Standard_Application</recordTypeName>
+</PathAssistant>

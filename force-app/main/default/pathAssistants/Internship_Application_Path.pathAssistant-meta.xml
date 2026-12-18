@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Application__c</entityName>
+    <fieldName>Application_Status__c</fieldName>
+    <masterLabel>Internship Application Path</masterLabel>
+    <pathAssistantSteps>
+        <fieldNames>Student__c</fieldNames>
+        <fieldNames>Recruiter_Comments__c</fieldNames>
+        <info>&lt;p&gt;Record the rejection reason in Recruiter Comments and update the application status.&lt;/p&gt;</info>
+        <picklistValueName>Rejected</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Student__c</fieldNames>
+        <fieldNames>Job_Requisition__c</fieldNames>
+        <fieldNames>Interview_Required__c</fieldNames>
+        <info>&lt;p&gt;Confirm the student&amp;#39;s selection and proceed with the placement offer process.&lt;/p&gt;</info>
+        <picklistValueName>Selected</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Student__c</fieldNames>
+        <fieldNames>Job_Requisition__c</fieldNames>
+        <fieldNames>Interview_Required__c</fieldNames>
+        <info>&lt;p&gt;Confirm that the student meets the recruitment criteria and prepare for the interview stage.&lt;/p&gt;</info>
+        <picklistValueName>Shortlisted</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Student__c</fieldNames>
+        <fieldNames>Job_Requisition__c</fieldNames>
+        <fieldNames>Application_Date__c</fieldNames>
+        <info>&lt;p&gt;Student, Job Requisition, Application Date&lt;/p&gt;</info>
+        <picklistValueName>Submitted</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Student__c</fieldNames>
+        <fieldNames>Number__c</fieldNames>
+        <fieldNames>Resume_Link__c</fieldNames>
+        <info>&lt;p&gt;Review the student&amp;#39;s application, academic details, skills, and screening score.&lt;/p&gt;</info>
+        <picklistValueName>Under Review</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Student__c</fieldNames>
+        <fieldNames>Recruiter_Comments__c</fieldNames>
+        <info>&lt;p&gt;Record the withdrawal details and update the application accordingly.&lt;/p&gt;</info>
+        <picklistValueName>Withdrawn</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>Internship_Application</recordTypeName>
+</PathAssistant>

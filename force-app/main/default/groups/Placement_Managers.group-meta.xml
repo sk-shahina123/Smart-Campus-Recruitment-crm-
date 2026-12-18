@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Group xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Users responsible for managing student placements and recruitment activities</description>
+    <doesIncludeBosses>true</doesIncludeBosses>
+    <name>Placement Managers</name>
+</Group>

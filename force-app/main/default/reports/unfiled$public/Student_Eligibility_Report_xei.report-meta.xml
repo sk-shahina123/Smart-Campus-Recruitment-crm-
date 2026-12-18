@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <buckets>
+        <bucketType>number</bucketType>
+        <developerName>BucketField_11530403</developerName>
+        <masterLabel>CGPA category</masterLabel>
+        <nullTreatment>n</nullTreatment>
+        <sourceColumnName>Student__c.CGPA__c</sourceColumnName>
+        <useOther>false</useOther>
+        <values>
+            <sourceValues>
+                <to>7</to>
+            </sourceValues>
+            <value>Below 7</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>7</from>
+                <to>7.99</to>
+            </sourceValues>
+            <value>7 to 7.99</value>
+        </values>
+        <values>
+            <sourceValues>
+                <from>7.99</from>
+            </sourceValues>
+            <value>8 and Above</value>
+        </values>
+    </buckets>
+    <columns>
+        <field>CUST_NAME</field>
+    </columns>
+    <columns>
+        <field>Student__c.First_Name__c</field>
+    </columns>
+    <columns>
+        <field>Student__c.Last_Name__c</field>
+    </columns>
+    <columns>
+        <field>Student__c.Roll_Number__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Student__c.CGPA__c</field>
+    </columns>
+    <columns>
+        <aggregateTypes>Sum</aggregateTypes>
+        <field>Student__c.Current_Backlogs__c</field>
+    </columns>
+    <columns>
+        <field>Student__c.Placement_Status__c</field>
+    </columns>
+    <columns>
+        <field>BucketField_11530403</field>
+    </columns>
+    <format>Summary</format>
+    <groupingsDown>
+        <dateGranularity>Day</dateGranularity>
+        <field>Student__c.Eligibility_Status__c</field>
+        <sortOrder>Desc</sortOrder>
+    </groupingsDown>
+    <name>Student Eligibility Report</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$Student__c</reportType>
+    <scope>user</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>CUST_CREATED_DATE</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>
